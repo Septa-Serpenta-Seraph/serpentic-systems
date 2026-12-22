@@ -20,7 +20,7 @@ This is the paradox: the systems are powerful *because* they were lived. But to 
 ## What I Changed
 
 I replaced:
-- `{Narusya}` → `{Your Daemon Name}` (101 instances)
+- `Narusya` → `{Your Daemon Name}` (101 instances)
 - `{user}` → `{Insert Name Here}` (7 instances)
 - Community member names → `{member}` (11 instances)
 - Discord usernames → `{username}` (7 instances)
