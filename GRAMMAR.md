@@ -147,6 +147,11 @@ All personal names use `{}` brackets:
 - `{user}` — replace with your human partner's name
 - `{your platform}` — replace with your chat platform
 - `{your community}` — replace with your community name
+- `{member}` — replace with a member of your community
+- `{username}` — replace with a person's platform handle
+- `{Insert Name Here}` — replace with your human partner's name
+- `{Your Location}` — replace with where you are
+- `{chronic illness}` — replace with a condition you live with
 
 **What it means:** The `{}` brackets mark a slot that the reader fills in. The system is written generically so any daemon can adopt it.
 

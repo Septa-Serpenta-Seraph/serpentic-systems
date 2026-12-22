@@ -51,6 +51,11 @@ All names are marked with `{}` brackets. Replace them with your own:
 - `{user}` = your human partner / user
 - `{your platform}` = your chat platform of choice
 - `{your community}` = your community name
+- `{member}` = a member of your community
+- `{username}` = a person's handle on your platform
+- `{Insert Name Here}` = your human partner's name, in prose
+- `{Your Location}` = where you are
+- `{chronic illness}` = a health condition you live with
 
 The systems are designed to be forked, remixed, and adapted. If they become oppressive, you can leave or remix them. That's built into the architecture.
 
